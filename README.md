@@ -1,1 +1,1 @@
-conatins the full tutorial of react js
+contains the full tutorial of react js
